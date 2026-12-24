@@ -1,0 +1,459 @@
+.nokos {
+  --background: #0c061b;
+  --surface: #130c24;
+  --surface-raised: #1a112e;
+  --surface-hover: #201538;
+  --border: #2a1f42;
+  --foreground: #f1f4f5;
+  --muted: #899ea2;
+  --subtle: #536d72;
+  --green: #c8a3f2;
+  --green-strong: #a16fdb;
+  --green-dark: #1d0c31;
+  --red: #ff9a94;
+  --blue: #8ad8e8;
+  --radius: 14px;
+}
+.nokos button, .nokos input, .nokos select { font: inherit; }
+.nokos button { color: inherit; }
+.nokos button:focus-visible, .nokos a:focus-visible, .nokos input:focus-visible, .nokos select:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+
+.nokos .portal-shell { min-height: 100vh; }
+.nokos .sidebar { display: none; }
+.nokos .main-column { min-height: 100vh; }
+.nokos .topbar { position: sticky; top: 0; z-index: 20; display: flex; min-height: 66px; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid rgb(42 31 66 / 88%); padding: 10px 16px; background: rgb(12 6 27 / 92%); backdrop-filter: blur(16px); }
+.nokos .mobile-brand { display: flex; align-items: center; gap: 9px; font-size: 12px; letter-spacing: .09em; white-space: nowrap; }
+.nokos .brand-lockup { display: inline-flex; align-items: center; gap: 11px; color: var(--foreground); text-decoration: none; }
+.nokos .brand-lockup > span:last-child { display: flex; flex-direction: column; gap: 3px; }
+.nokos .brand-lockup strong { font-size: 15px; letter-spacing: .13em; }
+.nokos .brand-lockup small { color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .2em; }
+.nokos .brand-mark { display: inline-grid; width: 36px; height: 36px; flex: 0 0 auto; place-items: center; border: 1px solid rgb(200 163 242 / 26%); border-radius: 12px; background: linear-gradient(145deg, #321a4d, #180f2c); color: var(--green); }
+.nokos .brand-mark svg { width: 17px; height: 17px; }
+.nokos .crumb { display: none; align-items: center; gap: 11px; color: var(--muted); font-size: 12px; }
+.nokos .crumb strong { color: var(--foreground); font-weight: 600; }
+.nokos .topbar-actions { display: flex; align-items: center; gap: 7px; }
+.nokos .mobile-logout { display: inline-flex; min-height: 42px; align-items: center; gap: 5px; border: 1px solid #51333b; border-radius: 12px; padding: 0 9px; background: #21151b; color: #f2a0ae; font-size: 10px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.nokos .mobile-logout svg { width: 14px; height: 14px; }
+.nokos .wallet-pill { display: flex; min-height: 42px; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 12px; padding: 5px 7px 5px 10px; background: var(--surface); cursor: pointer; white-space: nowrap; }
+.nokos .wallet-pill > svg { width: 15px; height: 15px; color: var(--green); }
+.nokos .wallet-pill strong { font-size: 11px; font-variant-numeric: tabular-nums; }
+.nokos .wallet-label { display: none; color: var(--muted); font-size: 11px; }
+.nokos .add-mini { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 8px; background: var(--green); color: #130721; }
+.nokos .add-mini svg { width: 15px; height: 15px; }
+.nokos .page-content { width: 100%; max-width: 1120px; margin: 0 auto; padding: 27px 16px 110px; }
+.nokos .welcome-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin: 8px 0 20px; }
+.nokos .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--green); font-size: 9px; font-weight: 800; letter-spacing: .16em; line-height: 1.3; }
+.nokos .status-dot, .nokos .online-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green-strong); box-shadow: 0 0 9px rgb(161 111 219 / 45%); }
+.nokos .welcome-row h1, .nokos .page-intro h1 { margin: 9px 0 6px; font-size: clamp(22px, 6vw, 32px); font-weight: 620; letter-spacing: -.045em; line-height: 1.15; }
+.nokos .welcome-row p, .nokos .page-intro p { max-width: 540px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
+.nokos .date-chip { display: none; align-items: center; gap: 7px; border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; color: var(--muted); font-size: 10px; white-space: nowrap; }
+.nokos .date-chip svg { width: 13px; height: 13px; color: var(--green); }
+.nokos .balance-card { position: relative; overflow: hidden; border: 1px solid #413054; border-radius: 18px; padding: 19px 18px 14px; background: radial-gradient(85% 130% at 100% 0%, rgb(144 99 195 / 19%), transparent 58%), linear-gradient(120deg, #1d0f2c 0%, #1a1124 65%, #130c23 100%); box-shadow: 0 18px 42px rgb(0 0 0 / 14%); }
+.nokos .balance-card::after { position: absolute; top: -48px; right: -34px; width: 150px; height: 150px; border: 1px solid rgb(200 163 242 / 10%); border-radius: 50%; content: ''; }
+.nokos .balance-card-top, .nokos .balance-card-bottom { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; }
+.nokos .balance-caption { color: #c1b2d3; font-size: 9px; font-weight: 700; letter-spacing: .15em; }
+.nokos .balance-amount { margin: 8px 0 18px; font-size: clamp(26px, 8vw, 35px); font-weight: 660; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.nokos .balance-icon { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgb(200 163 242 / 20%); border-radius: 14px; background: rgb(200 163 242 / 7%); color: var(--green); }
+.nokos .balance-icon svg { width: 19px; height: 19px; }
+.nokos .balance-card-bottom { border-top: 1px solid rgb(200 163 242 / 13%); padding-top: 12px; color: #bcb3c6; font-size: 10px; }
+.nokos .balance-card-bottom > span { display: flex; align-items: center; gap: 7px; }
+.nokos .balance-card-bottom button { display: inline-flex; align-items: center; gap: 7px; border: 0; padding: 4px 0 4px 8px; background: transparent; color: var(--green); font-size: 11px; font-weight: 700; cursor: pointer; }
+.nokos .balance-card-bottom button svg { width: 14px; height: 14px; }
+.nokos .stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 12px 0 22px; }
+.nokos .stat-card { display: grid; min-width: 0; grid-template-columns: 30px 1fr; align-items: center; column-gap: 9px; row-gap: 1px; border: 1px solid var(--border); border-radius: 14px; padding: 12px; background: var(--surface); }
+.nokos .stat-icon { display: grid; width: 30px; height: 30px; grid-row: span 2; place-items: center; border-radius: 9px; background: rgb(200 163 242 / 8%); color: var(--green); }
+.nokos .stat-icon svg { width: 15px; height: 15px; }
+.nokos .stat-label { overflow: hidden; color: var(--muted); font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.nokos .stat-card strong { font-size: 17px; font-weight: 650; }
+.nokos .stat-card small { display: none; }
+.nokos .buy-card, .nokos .history-panel, .nokos .settings-card { border: 1px solid var(--border); border-radius: 16px; padding: 17px; background: linear-gradient(155deg, rgb(26 17 46 / 95%), rgb(18 11 34 / 98%)); }
+.nokos .buy-heading { margin: 0 0 17px; }
+.nokos .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.nokos .section-heading h2 { margin: 5px 0 0; font-size: 16px; font-weight: 620; letter-spacing: -.02em; }
+.nokos .step-label { color: var(--subtle); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+.nokos .selection-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.nokos .field-label { display: flex; min-width: 0; flex-direction: column; gap: 8px; color: #b9c6c8; font-size: 11px; font-weight: 600; }
+.nokos .offer-select-label { margin-top: 12px; }
+.nokos .select-wrap, .nokos .searchable-select-wrap { position: relative; display: block; }
+.nokos .select-wrap select, .nokos .text-input { width: 100%; min-height: 44px; border: 1px solid #35294f; border-radius: 10px; padding: 0 13px; background: #0f091e; color: var(--foreground); font-size: 12px; }
+.nokos .select-wrap select { appearance: none; padding-right: 37px; }
+.nokos .select-wrap > svg { position: absolute; top: 50%; right: 12px; width: 15px; height: 15px; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.nokos .searchable-select-wrap > svg { position: absolute; z-index: 1; top: 50%; left: 12px; width: 15px; height: 15px; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.nokos .searchable-select-input { padding-left: 36px; }
+.nokos .searchable-select-input:focus { outline: 2px solid rgb(200 163 242 / 42%); outline-offset: 1px; }
+.nokos .searchable-options { position: absolute; z-index: 20; top: calc(100% + 5px); right: 0; left: 0; max-height: 240px; overflow-y: auto; border: 1px solid #35294f; border-radius: 10px; padding: 4px; background: #130c24; box-shadow: 0 12px 32px rgb(0 0 0 / 32%); }
+.nokos .searchable-option { display: block; width: 100%; border: 0; border-radius: 6px; padding: 9px 10px; background: transparent; color: var(--foreground); font-size: 12px; text-align: left; cursor: pointer; }
+.nokos .searchable-option:hover, .nokos .searchable-option[data-active="true"], .nokos .searchable-option[aria-selected="true"] { background: #1f1634; color: var(--green); }
+.nokos .searchable-empty { display: block; padding: 10px; color: var(--muted); font-size: 11px; }
+.nokos select option { background: #130c24; color: var(--foreground); }
+.nokos .quote-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 15px 0 13px; border: 1px solid rgb(200 163 242 / 10%); border-radius: 10px; padding: 11px 12px; background: rgb(200 163 242 / 4%); }
+.nokos .quote-row > div { display: flex; flex-direction: column; gap: 4px; }
+.nokos .quote-row span { color: #cdc7d3; font-size: 10px; }
+.nokos .quote-row small { color: var(--muted); font-size: 9px; }
+.nokos .quote-row > strong { color: var(--green); font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nokos .button { display: inline-flex; min-height: 43px; align-items: center; justify-content: center; gap: 9px; border: 1px solid transparent; border-radius: 10px; padding: 0 15px; font-size: 11px; font-weight: 750; cursor: pointer; transition: background .16s ease, border-color .16s ease, transform .16s ease; }
+.nokos .button:hover:not(:disabled) { transform: translateY(-1px); }
+.nokos .button:disabled { cursor: not-allowed; opacity: .54; }
+.nokos .button svg { width: 15px; height: 15px; }
+.nokos .button-primary { background: var(--green); color: #140821; }
+.nokos .button-primary:hover:not(:disabled) { background: #dcbdff; }
+.nokos .button-secondary { border-color: #3d3158; background: #1a122e; color: #e8edee; }
+.nokos .button-secondary:hover:not(:disabled) { border-color: #4b6d74; background: #221839; }
+.nokos .button-wide { width: 100%; }
+.nokos .section-block { margin-top: 26px; }
+.nokos .text-action { display: inline-flex; align-items: center; gap: 5px; border: 0; padding: 7px 0 7px 7px; background: transparent; color: var(--green); font-size: 10px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.nokos .text-action svg { width: 13px; height: 13px; }
+.nokos .transaction-list { display: flex; flex-direction: column; margin-top: 12px; }
+.nokos .transaction-row { display: flex; min-width: 0; align-items: center; gap: 10px; border-bottom: 1px solid rgb(42 31 66 / 70%); padding: 12px 0; }
+.nokos .transaction-row:last-child { border-bottom: 0; }
+.nokos .transaction-icon { display: grid; width: 34px; height: 34px; flex: 0 0 auto; place-items: center; border: 1px solid #352843; border-radius: 11px; background: rgb(200 163 242 / 7%); color: var(--green); }
+.nokos .transaction-icon svg { width: 15px; height: 15px; }
+.nokos .transaction-icon.dim { border-color: #302549; background: #19122b; color: #a2b2b5; }
+.nokos .transaction-icon.positive { border-color: #352843; background: rgb(200 163 242 / 7%); color: var(--green); }
+.nokos .transaction-copy { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 4px; }
+.nokos .transaction-copy strong { overflow: hidden; color: #e2e8e9; font-size: 10px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.nokos .transaction-copy small { color: var(--muted); font-size: 9px; }
+.nokos .transaction-amount { color: #e0e7e8; font-size: 10px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nokos .transaction-amount.is-positive { color: var(--green); }
+.nokos .empty-inline { margin: 0; padding: 20px 0; color: var(--muted); font-size: 11px; text-align: center; }
+.nokos .mobile-nav { position: fixed; z-index: 30; right: 0; bottom: 0; left: 0; display: flex; align-items: stretch; justify-content: space-around; border-top: 1px solid var(--border); padding: 6px 4px max(7px, env(safe-area-inset-bottom)); background: rgb(12 6 27 / 96%); backdrop-filter: blur(18px); }
+.nokos .mobile-nav-item { position: relative; display: flex; min-width: 0; flex: 1; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 0; padding: 6px 1px 4px; background: transparent; color: var(--muted); font-size: 8px; cursor: pointer; }
+.nokos .mobile-nav-item svg { width: 18px; height: 18px; }
+.nokos .mobile-nav-item.is-active { color: var(--green); }
+.nokos .mobile-nav-item.is-active::before { position: absolute; top: -7px; width: 24px; height: 2px; border-radius: 2px; background: var(--green); content: ''; }
+.nokos .page-intro { margin: 8px 0 22px; }
+.nokos .page-intro h1 { font-size: clamp(24px, 7vw, 32px); }
+.nokos .page-intro p { font-size: 12px; }
+.nokos .inline-alert, .nokos .info-note, .nokos .admin-notice { display: flex; align-items: flex-start; gap: 10px; border: 1px solid #57452b; border-radius: 12px; margin-bottom: 15px; padding: 12px; background: rgb(104 76 34 / 13%); color: #e7c994; font-size: 10px; line-height: 1.6; }
+.nokos .inline-alert svg, .nokos .info-note svg, .nokos .admin-notice > svg { width: 16px; height: 16px; flex: 0 0 auto; }
+.nokos .info-note { margin-top: 12px; border-color: #37264b; background: rgb(69 40 103 / 12%); color: #c7bad5; }
+.nokos .info-note p { margin: 0; }
+.nokos .order-list { display: flex; flex-direction: column; gap: 13px; }
+.nokos .order-card { border: 1px solid var(--border); border-radius: 16px; padding: 15px; background: linear-gradient(145deg, #170f2b, #130c23); }
+ .nokos .order-card-head, .nokos .order-service, .nokos .order-number-row, .nokos .order-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+ .nokos .cancel-order-area { margin-top: 14px; border: 1px solid rgba(255, 150, 130, 0.32); border-radius: 12px; padding: 12px; background: rgba(100, 35, 35, 0.18); }
+ .nokos .cancel-order-area::before { content: 'AKSI REFUND'; display: block; margin-bottom: 8px; color: #ffb0a2; font-size: 10px; font-weight: 800; letter-spacing: 0.14em; }
+ .nokos .cancel-hint { margin: 0; color: #ffc5ba; font-size: 12px; font-weight: 700; }
+ .nokos .cancel-order { width: 100%; justify-content: center; border-color: #f17867; background: #6d2e2a; color: #fff2ef; font-weight: 800; }
+ .nokos .cancel-order:hover { background: #893b34; }
+.nokos .order-service { justify-content: flex-start; }
+.nokos .service-icon { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #372848; border-radius: 11px; background: #1e112d; color: var(--green); }
+.nokos .service-icon svg { width: 17px; height: 17px; }
+.nokos .order-service > div { display: flex; flex-direction: column; gap: 3px; }
+.nokos .order-service strong { font-size: 12px; }
+.nokos .order-service small { color: var(--muted); font-size: 9px; }
+.nokos .live-badge, .nokos .connection-chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #3b2752; border-radius: 30px; padding: 5px 8px; background: rgb(52 18 91 / 13%); color: var(--green); font-size: 8px; font-weight: 800; letter-spacing: .08em; white-space: nowrap; }
+.nokos .live-badge .online-dot, .nokos .connection-chip .online-dot { width: 6px; height: 6px; }
+.nokos .order-number-row { margin: 14px 0 10px; border-top: 1px solid var(--border); padding-top: 12px; color: var(--muted); font-size: 10px; }
+.nokos .order-number-row strong { color: var(--foreground); font-size: 12px; }
+.nokos .otp-display.otp-previous { opacity: 0.7; border-color: rgba(149, 164, 171, 0.28); background: rgba(20, 32, 39, 0.7); }
+ .nokos .otp-display.otp-previous strong { color: #aebdc0; }
+ .nokos .otp-display { display: flex; min-height: 64px; align-items: center; justify-content: space-between; border: 1px dashed #443653; border-radius: 12px; padding: 10px 13px; background: rgb(200 163 242 / 4%); }
+.nokos .otp-display > div { display: flex; flex-direction: column; gap: 4px; }
+.nokos .otp-display span { color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .13em; }
+.nokos .otp-display strong { color: var(--green); font-size: 22px; letter-spacing: .14em; }
+.nokos .otp-display button, .nokos .icon-button { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid var(--border); border-radius: 10px; background: #1a122e; color: #c5d1d3; cursor: pointer; }
+.nokos .otp-display button:disabled { cursor: not-allowed; opacity: .45; }
+.nokos .otp-display button svg, .nokos .icon-button svg { width: 15px; height: 15px; }
+.nokos .order-footer { margin-top: 12px; }
+.nokos .order-footer > span { display: inline-flex; align-items: center; gap: 5px; color: #c0cbcd; font-size: 9px; white-space: nowrap; }
+.nokos .order-footer > span svg { width: 13px; height: 13px; color: var(--green); }
+.nokos .resend-button { min-height: 36px; gap: 6px; padding: 0 10px; font-size: 9px; }
+.nokos .resend-button svg { width: 13px; height: 13px; }
+.nokos .repeat-hint { margin: 10px 0 0; color: var(--subtle); font-size: 9px; }
+.nokos .status-muted { color: var(--muted); font-size: 10px; text-transform: capitalize; }
+.nokos .count-chip { border: 1px solid var(--border); border-radius: 30px; padding: 6px 9px; color: var(--muted); font-size: 9px; white-space: nowrap; }
+.nokos .history-panel { margin-bottom: 13px; }
+.nokos .history-panel .transaction-list { margin-top: 5px; }
+.nokos .empty-state { display: flex; min-height: 230px; flex-direction: column; align-items: center; justify-content: center; border: 1px dashed #33274e; border-radius: 16px; padding: 24px; background: rgb(19 12 36 / 60%); text-align: center; }
+.nokos .empty-state > span { display: grid; width: 46px; height: 46px; place-items: center; border-radius: 15px; background: #1d112b; color: var(--green); }
+.nokos .empty-state svg { width: 21px; height: 21px; }
+.nokos .empty-state h2 { margin: 14px 0 5px; font-size: 14px; }
+.nokos .empty-state p { max-width: 260px; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
+.nokos .admin-notice { border-color: #38284a; background: rgb(63 38 92 / 12%); color: #c9bed6; }
+.nokos .admin-notice > svg { color: var(--green); }
+.nokos .admin-notice strong { display: block; margin-bottom: 3px; color: var(--foreground); font-size: 11px; }
+.nokos .admin-notice p { margin: 0; color: #b0a8b9; font-size: 10px; line-height: 1.6; }
+.nokos .admin-form { display: flex; flex-direction: column; gap: 12px; }
+.nokos .settings-card > .section-heading { margin-bottom: 16px; }
+.nokos .settings-card > .section-heading > svg { width: 16px; height: 16px; color: var(--muted); }
+.nokos .admin-fields { display: grid; gap: 12px; }
+.nokos .admin-fields.two, .nokos .admin-fields.three { grid-template-columns: minmax(0, 1fr); }
+.nokos .text-input { min-width: 0; }
+.nokos .text-input::placeholder { color: #627a7f; }
+.nokos .provider-card-heading { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+.nokos .settings-icon { display: grid; width: 36px; height: 36px; flex: 0 0 auto; place-items: center; border: 1px solid #38294a; border-radius: 11px; background: #1f132c; color: var(--green); }
+.nokos .settings-icon svg { width: 17px; height: 17px; }
+.nokos .provider-card-heading > div { min-width: 0; flex: 1; }
+.nokos .provider-card-heading h2 { margin: 0 0 4px; font-size: 12px; }
+.nokos .provider-card-heading p { margin: 0; color: var(--muted); font-size: 9px; line-height: 1.45; }
+.nokos .connection-chip { display: none; border-color: var(--border); background: #19122b; color: var(--muted); font-size: 7px; }
+.nokos .connection-chip.connected { display: inline-flex; border-color: #3b2752; background: rgb(52 18 91 / 13%); color: var(--green); }
+.nokos .provider-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.nokos .provider-actions .button { flex: 1; min-width: 180px; }
+.nokos .quote-status { margin: 8px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+.nokos .contract-card { border: 1px solid #372f4b; border-radius: 12px; padding: 14px; background: #100a1f; }
+.nokos .contract-card strong { font-size: 10px; }
+.nokos .contract-card p { margin: 7px 0 0; color: var(--muted); font-size: 9px; line-height: 1.75; }
+.nokos .contract-card code { color: #d5c6e6; font-size: 9px; overflow-wrap: anywhere; }
+.nokos .form-alert { display: flex; align-items: flex-start; gap: 8px; border: 1px solid; border-radius: 10px; padding: 10px 12px; font-size: 10px; line-height: 1.5; }
+.nokos .form-alert.error { border-color: #673b3a; background: rgb(117 47 45 / 14%); color: #ffaaa4; }
+.nokos .form-alert.success { border-color: #3b2752; background: rgb(52 18 91 / 13%); color: var(--green); }
+.nokos .form-alert svg { width: 14px; height: 14px; flex: 0 0 auto; }
+.nokos .toast-banner { position: fixed; z-index: 50; top: 76px; right: 12px; left: 12px; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; border: 1px solid #3b2752; border-radius: 12px; padding: 12px 13px; background: #1a0f26; box-shadow: 0 15px 36px rgb(0 0 0 / 32%); color: #e3d6f1; font-size: 11px; line-height: 1.5; }
+.nokos .toast-banner.error { border-color: #673b3a; background: #2a1718; color: #ffd1cd; }
+.nokos .toast-banner button { display: grid; width: 22px; height: 22px; flex: 0 0 auto; place-items: center; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.nokos .toast-banner svg { width: 14px; height: 14px; }
+.nokos .modal-backdrop { position: fixed; z-index: 60; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding: 0; background: rgb(4 1 10 / 76%); backdrop-filter: blur(8px); }
+.nokos .dialog-card { width: min(100%, 480px); max-height: min(88dvh, 760px); overflow: auto; border: 1px solid #33284b; border-radius: 20px 20px 0 0; padding: 20px 18px max(19px, env(safe-area-inset-bottom)); background: #130c25; box-shadow: 0 -18px 60px rgb(0 0 0 / 35%); }
+.nokos .dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 15px; }
+.nokos .dialog-head h2 { margin: 6px 0 0; font-size: 19px; letter-spacing: -.03em; }
+.nokos .dialog-description { margin: 12px 0 16px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.nokos .amount-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+.nokos .amount-choice { min-height: 40px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: #dbe3e4; font-size: 10px; font-weight: 650; cursor: pointer; }
+.nokos .amount-choice.selected { border-color: #674a89; background: #1f132d; color: var(--green); }
+.nokos .dialog-card > .button { margin-top: 15px; }
+.nokos .qr-amount { margin: 14px 0; color: var(--green); font-size: 25px; font-weight: 680; text-align: center; font-variant-numeric: tabular-nums; }
+.nokos .qr-frame { display: grid; min-height: 238px; place-items: center; border: 1px solid var(--border); border-radius: 15px; margin: 0 auto 14px; padding: 15px; background: #f8f7fa; }
+.nokos .qr-frame img { width: min(100%, 230px); max-height: 230px; object-fit: contain; }
+.nokos .qr-fallback { display: flex; flex-direction: column; align-items: center; gap: 10px; color: #2f243c; font-size: 10px; text-align: center; }
+.nokos .qr-fallback svg { width: 30px; height: 30px; }
+.nokos .qr-meta { display: flex; justify-content: space-between; margin-top: 12px; color: var(--muted); font-size: 10px; }
+.nokos .qr-meta strong { color: #dce4e5; }
+.nokos .qr-footnote { margin: 10px 0 0; color: var(--muted); font-size: 9px; line-height: 1.5; text-align: center; }
+.nokos .center-state { display: grid; min-height: 100dvh; place-items: center; padding: 24px; }
+.nokos .state-card, .nokos .loading-card { display: flex; width: min(100%, 370px); flex-direction: column; align-items: center; gap: 10px; border: 1px solid var(--border); border-radius: 16px; padding: 28px; background: var(--surface); text-align: center; }
+.nokos .state-card > svg { width: 25px; height: 25px; color: var(--green); }
+.nokos .state-card h1 { margin: 3px 0 0; font-size: 17px; }
+.nokos .state-card p { margin: 0 0 8px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.nokos .loading-card { flex-direction: row; justify-content: center; color: var(--muted); font-size: 11px; }
+.nokos .spin { animation: nokos-spin 1s linear infinite; }
+@keyframes nokos-spin { to { transform: rotate(360deg); } }
+
+.nokos .auth-layout { display: grid; min-height: 100dvh; grid-template-columns: minmax(0, 1fr); }
+.nokos .auth-panel { position: relative; display: flex; min-height: 205px; flex-direction: column; justify-content: space-between; overflow: hidden; border-bottom: 1px solid #332544; padding: 23px 22px 22px; background: radial-gradient(70% 100% at 85% 0%, rgb(117 81 158 / 22%), transparent 65%), linear-gradient(145deg, #191023, #100a1d); }
+.nokos .auth-panel::after { position: absolute; top: 49px; right: -70px; width: 210px; height: 210px; border: 1px solid rgb(200 163 242 / 10%); border-radius: 50%; content: ''; }
+.nokos .auth-copy { position: relative; z-index: 1; margin: 24px 0 12px; }
+.nokos .auth-copy h1 { margin: 11px 0 8px; font-size: clamp(28px, 8vw, 40px); font-weight: 670; letter-spacing: -.055em; line-height: 1.05; }
+.nokos .auth-copy h1 span { color: var(--green); }
+.nokos .auth-copy p { max-width: 420px; margin: 0; color: #b9b2c1; font-size: 11px; line-height: 1.65; }
+.nokos .auth-proof { display: none; position: relative; z-index: 1; align-items: center; gap: 10px; }
+.nokos .auth-proof > span { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid rgb(200 163 242 / 20%); border-radius: 12px; color: var(--green); }
+.nokos .auth-proof svg { width: 17px; height: 17px; }
+.nokos .auth-proof > div { display: flex; flex-direction: column; gap: 3px; }
+.nokos .auth-proof strong { font-size: 10px; }
+.nokos .auth-proof small { color: var(--muted); font-size: 9px; }
+.nokos .auth-form-wrap { display: grid; place-items: start center; padding: 24px 16px 48px; }
+.nokos .auth-card { display: flex; width: 100%; max-width: 390px; flex-direction: column; gap: 14px; border: 1px solid var(--border); border-radius: 17px; padding: 21px 18px; background: #130c24; box-shadow: 0 20px 50px rgb(0 0 0 / 18%); }
+.nokos .auth-card > h2 { margin: -8px 0 -10px; font-size: 21px; letter-spacing: -.035em; }
+.nokos .auth-card > p { margin: 0 0 4px; color: var(--muted); font-size: 10px; line-height: 1.5; }
+.nokos .auth-brand { align-self: flex-start; }
+.nokos .auth-switch { color: var(--muted); font-size: 10px; text-align: center; }
+.nokos .auth-switch button { border: 0; padding: 0 0 0 3px; background: transparent; color: var(--green); font-size: inherit; font-weight: 700; cursor: pointer; }
+.nokos .auth-terms { color: var(--subtle); font-size: 9px; line-height: 1.55; text-align: center; }
+
+@media (min-width: 560px) {
+  .nokos .topbar { padding-right: 24px; padding-left: 24px; }
+  .nokos .mobile-brand { display: none; }
+  .nokos .crumb { display: flex; }
+  .nokos .wallet-label { display: inline; }
+  .nokos .page-content { padding: 34px 24px 70px; }
+  .nokos .date-chip { display: inline-flex; }
+  .nokos .balance-card { padding: 22px 23px 15px; }
+  .nokos .stat-card { padding: 14px; }
+  .nokos .stat-card small { display: block; grid-column: 2; color: var(--muted); font-size: 9px; }
+  .nokos .selection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nokos .buy-card { padding: 20px; }
+  .nokos .mobile-nav { display: none; }
+  .nokos .modal-backdrop { align-items: center; padding: 24px; }
+  .nokos .dialog-card { border-radius: 20px; padding: 22px; }
+  .nokos .amount-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nokos .admin-fields.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nokos .admin-fields.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nokos .connection-chip { display: inline-flex; }
+  .nokos .auth-layout { min-height: 100dvh; grid-template-columns: minmax(0, .95fr) minmax(400px, 1.05fr); }
+  .nokos .auth-panel { min-height: 100dvh; justify-content: flex-start; border-right: 1px solid #332544; border-bottom: 0; padding: 36px clamp(28px, 6vw, 80px); }
+  .nokos .auth-copy { margin: auto 0; }
+  .nokos .auth-copy h1 { font-size: clamp(36px, 5vw, 58px); }
+  .nokos .auth-copy p { font-size: 13px; }
+  .nokos .auth-proof { display: flex; margin-bottom: 6px; }
+  .nokos .auth-form-wrap { align-items: center; padding: 30px; }
+  .nokos .auth-card { gap: 16px; padding: 28px; }
+}
+
+@media (min-width: 900px) {
+  .nokos .portal-shell { display: grid; grid-template-columns: 228px minmax(0, 1fr); }
+  .nokos .sidebar { position: sticky; top: 0; display: flex; height: 100dvh; flex-direction: column; border-right: 1px solid var(--border); padding: 25px 15px 14px; background: rgb(14 7 29 / 95%); }
+  .nokos .sidebar .brand-lockup { padding: 0 8px; }
+  .nokos .sidebar-label { margin: 37px 10px 10px; color: var(--subtle); font-size: 9px; font-weight: 800; letter-spacing: .14em; }
+  .nokos .side-nav { display: flex; flex-direction: column; gap: 5px; }
+  .nokos .nav-item { display: flex; min-height: 42px; align-items: center; gap: 11px; border: 1px solid transparent; border-radius: 10px; padding: 0 11px; background: transparent; color: #9aacb0; font-size: 11px; text-align: left; cursor: pointer; }
+  .nokos .nav-item svg { width: 16px; height: 16px; }
+  .nokos .nav-item:hover { background: rgb(255 255 255 / 3%); color: var(--foreground); }
+  .nokos .nav-item.is-active { border-color: rgb(200 163 242 / 13%); background: linear-gradient(90deg, rgb(83 51 119 / 19%), rgb(83 51 119 / 5%)); color: var(--green); }
+  .nokos .sidebar-bottom { display: flex; flex-direction: column; gap: 13px; margin-top: auto; }
+  .nokos .help-card { border: 1px solid #2f233d; border-radius: 12px; padding: 12px; background: #120c21; }
+  .nokos .help-icon { display: grid; width: 27px; height: 27px; place-items: center; border-radius: 8px; background: #211332; color: var(--green); }
+  .nokos .help-icon svg { width: 14px; height: 14px; }
+  .nokos .help-card strong { display: block; margin: 9px 0 4px; font-size: 10px; }
+  .nokos .help-card p { margin: 0; color: var(--muted); font-size: 9px; line-height: 1.5; }
+  .nokos .profile-button { display: flex; min-width: 0; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 11px; padding: 9px 8px; background: #120b22; text-align: left; cursor: pointer; }
+  .nokos .avatar-initial { display: grid; width: 28px; height: 28px; flex: 0 0 auto; place-items: center; border: 1px solid #4b3762; border-radius: 9px; background: #241635; color: var(--green); font-size: 10px; font-weight: 800; }
+  .nokos .profile-copy { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 3px; }
+  .nokos .profile-copy strong, .nokos .profile-copy small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .nokos .profile-copy strong { font-size: 9px; }
+  .nokos .profile-copy small { color: var(--muted); font-size: 8px; }
+  .nokos .profile-button > svg { width: 13px; height: 13px; color: var(--muted); }
+  .nokos .topbar { height: 68px; padding: 0 32px; }
+  .nokos .page-content { padding: 36px 32px 60px; }
+  .nokos .welcome-row { margin: 4px 0 23px; }
+  .nokos .welcome-row h1 { font-size: 32px; }
+  .nokos .welcome-row p { font-size: 13px; }
+  .nokos .balance-card { max-width: 100%; }
+  .nokos .stat-grid { gap: 14px; margin: 14px 0 23px; }
+  .nokos .stat-card { grid-template-columns: 38px 1fr; column-gap: 11px; padding: 15px; }
+  .nokos .stat-icon { width: 36px; height: 36px; }
+  .nokos .buy-card { padding: 22px; }
+  .nokos .selection-grid { gap: 14px; }
+  .nokos .mobile-nav { display: none; }
+  .nokos .toast-banner { top: 82px; right: 25px; left: auto; max-width: 420px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nokos *::before, .nokos *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+.nokos { --background: oklch(0.14 0.02 275); --surface: oklch(1 0 0 / 0.04); --surface-raised: oklch(1 0 0 / 0.06); --surface-hover: oklch(1 0 0 / 0.08); --border: oklch(1 0 0 / 0.09); --foreground: oklch(0.97 0.01 270); --muted: oklch(0.72 0.03 270); --green: oklch(0.74 0.17 285); --green-strong: oklch(0.68 0.2 285); --blue: oklch(0.82 0.14 195); color: var(--foreground); font-size: 14px; }
+.nokos .page-content { max-width: none; padding: 0; }
+.nokos .buy-card, .nokos .history-panel, .nokos .settings-card, .nokos .stat-card, .nokos .order-card, .nokos .dialog-card { backdrop-filter: blur(20px); }
+
+.nokos .business-summary { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.nokos .business-summary-heading { margin-bottom: 2px; }
+.nokos .business-summary-heading h2 { font-size: 19px; }
+.nokos .business-summary-heading .text-action { min-height: 34px; }
+.nokos .business-summary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.nokos .business-metric-card { display: flex; min-width: 0; min-height: 130px; flex-direction: column; justify-content: space-between; gap: 12px; border: 1px solid var(--border); border-radius: 15px; padding: 13px; background: linear-gradient(145deg, rgb(29 18 48 / 96%), rgb(18 11 34 / 98%)); }
+.nokos .business-metric-label { display: flex; min-width: 0; align-items: center; gap: 8px; color: var(--muted); font-size: 10px; font-weight: 650; }
+.nokos .business-metric-icon { display: grid; width: 29px; height: 29px; flex: 0 0 auto; place-items: center; border: 1px solid rgb(200 163 242 / 16%); border-radius: 9px; background: rgb(200 163 242 / 8%); color: var(--green); }
+.nokos .business-metric-icon svg { width: 14px; height: 14px; }
+.nokos .business-metric-value { overflow-wrap: anywhere; color: var(--foreground); font-size: clamp(14px, 4vw, 22px); font-weight: 700; letter-spacing: -.035em; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.nokos .business-metric-detail { color: var(--muted); font-size: 9px; line-height: 1.5; }
+.nokos .business-summary-note { margin: 0; border: 1px solid rgb(200 163 242 / 12%); border-radius: 11px; padding: 11px 12px; background: rgb(200 163 242 / 4%); color: var(--muted); font-size: 10px; line-height: 1.6; }
+.nokos .business-summary-state { display: flex; min-height: 96px; align-items: center; justify-content: center; gap: 9px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--muted); font-size: 11px; }
+.nokos .business-summary-state svg { width: 16px; height: 16px; }
+.nokos .business-summary-alert { display: flex; align-items: center; gap: 9px; border: 1px solid rgb(255 154 148 / 24%); border-radius: 11px; padding: 11px 12px; background: rgb(255 154 148 / 7%); color: #ffc5bf; font-size: 10px; line-height: 1.5; }
+.nokos .business-summary-alert > svg { width: 15px; height: 15px; flex: 0 0 auto; }
+.nokos .business-summary-alert .text-action { margin-left: auto; }
+.nokos .business-topups { margin-bottom: 0; }
+.nokos .business-topup-list { display: flex; flex-direction: column; margin: 7px 0 0; padding: 0; list-style: none; }
+.nokos .business-topup-row { display: grid; min-width: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; border-bottom: 1px solid rgb(42 31 66 / 70%); padding: 12px 0; }
+.nokos .business-topup-row:last-child { border-bottom: 0; }
+.nokos .business-topup-user { display: flex; min-width: 0; align-items: center; gap: 9px; }
+.nokos .business-topup-user .transaction-icon { width: 32px; height: 32px; }
+.nokos .business-topup-copy { display: flex; min-width: 0; flex-direction: column; gap: 5px; }
+.nokos .business-topup-copy strong { overflow: hidden; color: var(--foreground); font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.nokos .business-topup-copy small { display: flex; align-items: center; gap: 4px; color: var(--muted); font-size: 9px; white-space: nowrap; }
+.nokos .business-topup-copy small svg { width: 11px; height: 11px; color: var(--green); }
+.nokos .business-topup-amount { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-variant-numeric: tabular-nums; text-align: right; }
+.nokos .business-topup-amount strong { color: var(--foreground); font-size: 10px; white-space: nowrap; }
+.nokos .business-topup-amount small { color: var(--muted); font-size: 9px; white-space: nowrap; }
+
+@media (min-width: 900px) {
+  .nokos .business-summary-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .nokos .business-metric-card { min-height: 148px; padding: 17px; }
+  .nokos .business-topups { padding: 21px; }
+}
+
+/* ===== Tema "Kartu SIM" ===== */
+.nokos { --background:#100a24; --surface:#1b1238; --border:#35266a; --foreground:#f4f0ff; --muted:#aa9fce; --subtle:#8477ad; --green:#5cf2c2; --green-strong:#34d9a7; --violet:#7c5cff; --chip:#ffcb52; }
+.nokos .eyebrow, .nokos .step-label { display:none; }
+.nokos .nk-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.nokos .nk-head h1 { margin:0; font-family:var(--font-space-grotesk,'Space Grotesk'),sans-serif; font-size:clamp(26px,7vw,34px); font-weight:700; letter-spacing:-.03em; }
+.nokos .nk-head p { margin:4px 0 0; color:var(--muted); font-size:13px; }
+.nokos .nk-wallet { display:flex; align-items:center; gap:10px; border:1px solid var(--border); border-radius:99px; padding:6px 6px 6px 16px; background:var(--surface); cursor:pointer; font-variant-numeric:tabular-nums; }
+.nokos .nk-wallet b { display:grid; width:30px; height:30px; place-items:center; border-radius:50%; background:var(--green); color:#08251c; }
+.nokos .nk-nav { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:4px; border:1px solid var(--border); border-radius:20px; padding:5px; background:var(--surface); }
+.nokos .nk-nav button { display:flex; flex-direction:column; align-items:center; gap:5px; min-width:0; border:0; border-radius:15px; padding:10px 2px; background:transparent; color:var(--muted); font-size:11px; cursor:pointer; }
+.nokos .nk-nav button svg { width:18px; height:18px; }
+.nokos .nk-nav button[aria-current="page"] { background:var(--violet); color:#fff; font-weight:700; }
+.nokos .welcome-row h1, .nokos .page-intro h1, .nokos .section-heading h2 { font-family:var(--font-space-grotesk,'Space Grotesk'),sans-serif; }
+/* Saldo sebagai kartu SIM: sudut terpotong + chip emas */
+.nokos .balance-card { border:0; border-radius:24px; padding:24px 22px 18px; background:linear-gradient(130deg,#8b6cff,#5531d6 60%,#3b1d9e); clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,0 100%); box-shadow:none; }
+.nokos .balance-card::after { top:auto; right:-60px; bottom:-90px; width:220px; height:220px; border:28px solid rgb(255 255 255/8%); }
+.nokos .balance-icon { width:52px; height:40px; margin-right:18px; border:0; border-radius:9px; background:repeating-linear-gradient(0deg,transparent 0 12px,rgb(90 55 0/35%) 12px 13px),var(--chip); color:#4a2d00; }
+.nokos .balance-caption, .nokos .balance-card-bottom { color:#e5ddff; font-size:12px; letter-spacing:0; }
+.nokos .balance-amount { font-family:var(--font-space-grotesk,'Space Grotesk'),sans-serif; font-size:clamp(34px,11vw,48px); font-weight:700; }
+.nokos .balance-card-bottom { border-color:rgb(255 255 255/22%); }
+.nokos .balance-card-bottom button { border-radius:99px; padding:9px 16px; background:#fff; color:#3b1d9e; font-size:12px; }
+.nokos .stat-card, .nokos .buy-card, .nokos .history-panel, .nokos .settings-card, .nokos .dialog-card { border-color:var(--border); border-radius:22px; background:var(--surface); }
+.nokos .stat-card strong { font-size:22px; }
+.nokos .stat-label { font-size:11px; white-space:normal; }
+.nokos .field-label { color:var(--foreground); font-size:12px; }
+.nokos .select-wrap select, .nokos .text-input { min-height:50px; border-color:var(--border); border-radius:14px; background:#120b2a; font-size:14px; }
+.nokos .searchable-select-input { padding-left:38px; }
+.nokos .searchable-options { border-color:var(--border); border-radius:14px; background:#1b1238; }
+/* Harga sebagai sobekan tiket */
+.nokos .quote-row { border:0; border-top:2px dashed var(--border); border-bottom:2px dashed var(--border); border-radius:0; padding:16px 2px; background:none; }
+.nokos .quote-row span { font-size:14px; } .nokos .quote-row small { font-size:11px; }
+.nokos .quote-row > strong { font-size:26px; }
+.nokos .button { min-height:50px; border-radius:15px; font-size:13px; }
+.nokos .button-primary { background:var(--green); color:#08251c; }
+.nokos .button-primary:hover:not(:disabled) { background:#8ff8d6; }
+.nokos .button-secondary { border-color:var(--border); background:#2a1d58; }
+.nokos .order-card { border:1px solid var(--border); border-radius:22px; background:var(--surface); }
+.nokos .order-number-row strong { font-size:21px; font-variant-numeric:tabular-nums; }
+/* OTP sebagai gelembung SMS */
+.nokos .otp-display { border:0; border-radius:18px 18px 18px 4px; background:var(--green); color:#08251c; }
+.nokos .otp-display span { color:#0c4a37; }
+.nokos .otp-display strong { color:#08251c; font-size:34px; letter-spacing:.18em; font-variant-numeric:tabular-nums; }
+.nokos .otp-display button { color:#08251c; }
+.nokos .otp-previous { background:#2a1d58; } .nokos .otp-previous span, .nokos .otp-previous strong { color:var(--muted); font-size:14px; }
+.nokos .transaction-row { border-color:var(--border); }
+.nokos .transaction-icon { border:0; border-radius:50%; background:#2a1d58; }
+.nokos .transaction-copy strong, .nokos .transaction-amount { font-size:12px; } .nokos .transaction-copy small { font-size:11px; }
+
+/* ===== Tata letak baru: pilih lewat ubin ===== */
+.nokos .balance-card { padding:16px 20px; }
+.nokos .balance-amount { margin:2px 0 10px; font-size:30px; }
+.nokos .nk-picker { display:flex; flex-direction:column; gap:12px; margin-top:20px; }
+.nokos .nk-picker h2 { margin:8px 0 0; font-size:17px; }
+.nokos .nk-picker button[aria-pressed] { border:2px solid transparent; background:var(--surface); cursor:pointer; }
+.nokos .nk-picker button[aria-pressed="true"] { border-color:var(--green); background:#173044; }
+.nokos .nk-countries { display:flex; gap:10px; overflow-x:auto; padding-bottom:4px; }
+.nokos .nk-countries button { display:flex; flex:0 0 96px; flex-direction:column; align-items:center; gap:3px; border-radius:18px; padding:12px 6px; font-size:12px; }
+.nokos .nk-countries span { font-size:32px; }
+.nokos .nk-picker small { color:var(--muted); font-size:11px; }
+.nokos .nk-services { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+.nokos .nk-services button { display:flex; flex-direction:column; align-items:center; gap:7px; border-radius:18px; padding:12px 3px; font-size:11px; overflow-wrap:anywhere; }
+.nokos .nk-logo { position:relative; display:grid; width:44px; height:44px; place-items:center; overflow:hidden; border-radius:14px; color:#fff; font-size:20px; font-style:normal; font-weight:700; }
+.nokos .nk-logo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.nokos .nk-offers { display:flex; flex-direction:column; gap:8px; }
+.nokos .nk-offers button { display:flex; justify-content:space-between; align-items:center; border-radius:16px; padding:12px 14px; text-align:left; }
+.nokos .nk-offers button > span { display:flex; flex-direction:column; }
+.nokos .nk-buybar { position:sticky; bottom:12px; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:12px; border-radius:22px; padding:10px 10px 10px 18px; background:#f4f0ff; color:#1b1238; }
+.nokos .nk-buybar > div { display:flex; flex-direction:column; }
+.nokos .nk-buybar small { color:#5a4d85; }
+.nokos .nk-buybar strong { font-size:22px; font-variant-numeric:tabular-nums; }
+.nokos .nk-buybar .button-primary { background:var(--violet); color:#fff; }
+.nokos .nk-sheet { display:flex; flex-direction:column; gap:14px; max-height:85dvh; overflow-y:auto; }
+.nokos .nk-qty { display:flex; justify-content:space-between; align-items:center; }
+.nokos .nk-qty span { display:flex; flex-direction:column; }
+.nokos .nk-qty small { color:var(--muted); font-size:11px; }
+.nokos .nk-qty > div { display:flex; align-items:center; gap:14px; }
+.nokos .nk-qty button { width:44px; height:44px; border:0; border-radius:50%; background:var(--violet); font-size:24px; cursor:pointer; }
+.nokos .nk-qty button:disabled { opacity:.35; }
+.nokos .nk-qty output { min-width:20px; text-align:center; font-size:22px; font-weight:700; }
+
+.nokos .nk-detail { display:grid; grid-template-columns:auto 1fr; gap:9px 16px; margin:0; font-size:14px; }
+.nokos .nk-detail dt { color:var(--muted); }
+.nokos .nk-detail dd { margin:0; text-align:right; font-weight:700; }
+
+/* OTP kaca ungu + tombol salin nomor */
+.nokos .otp-display { border:1px solid rgb(160 130 255/35%); border-radius:18px; background:rgb(124 92 255/16%); color:var(--foreground); }
+.nokos .otp-display span { color:var(--muted); }
+.nokos .otp-display strong { color:#e4dbff; }
+.nokos .otp-display button { color:#e4dbff; }
+.nokos .otp-previous { background:rgb(124 92 255/7%); }
+.nokos .nk-number { display:flex; align-items:center; gap:10px; }
+.nokos .nk-number button { display:grid; width:38px; height:38px; flex:0 0 auto; place-items:center; border:1px solid rgb(160 130 255/35%); border-radius:12px; background:rgb(124 92 255/16%); color:#e4dbff; cursor:pointer; }
+.nokos .nk-number button svg { width:17px; height:17px; }

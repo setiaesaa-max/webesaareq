@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/nokos/cron/prune-orders",
+      "schedule": "0 2 * * *"
+    }
+  ]
+}
