@@ -1,0 +1,29 @@
+.teks-berjalan {
+  overflow: hidden;
+  white-space: nowrap;
+  border-top: 1px solid oklch(1 0 0 / 8%);
+  background: rgb(255 59 59 / 8%);
+  padding: 9px 0;
+  color: #ff3b3b;
+  font-size: 14px;
+  font-weight: 700;
+}
+.teks-berjalan-jalur {
+  display: flex;
+  width: max-content;
+  animation: teks-jalan linear infinite;
+}
+.teks-berjalan:hover .teks-berjalan-jalur {
+  animation-play-state: paused;
+}
+.teks-berjalan-grup {
+  display: flex;
+}
+.teks-berjalan-grup span {
+  padding-right: 48px;
+}
+@keyframes teks-jalan {
+  to {
+    transform: translateX(-50%);
+  }
+}
